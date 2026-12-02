@@ -3,163 +3,129 @@
   "pillar": "cortes-carnes-aves-pescados-y-verduras",
   "path": "/cortes-carnes-aves-pescados-y-verduras/",
   "isPillar": true,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "como cocinar cortes carnes pollo salmon y verduras en parrilla electrica",
   "title": "Cortes, Carnes, Aves, Pescados y Verduras en Parrilla Eléctrica de Interior",
-  "seoTitle": "Cortes, Carnes, Aves, Pescados y Verduras en Parrilla Eléctrica de Interior | ParrillaEnCasa.com",
-  "metaDescription": "Guía completa sobre técnicas específicas por alimento para lograr sellado Maillard jugoso en ribeye, entraña, hamburguesas, pechuga de pollo, salmón con piel, cerdo, paninis y verduras asadas dentro de casa. Compara George Foreman, Cuisinart, Hamilton Beach y Ninja en Amazon EE. UU.",
-  "excerpt": "Explora 150 guías sobre técnicas específicas por alimento para lograr sellado Maillard jugoso en ribeye, entraña, hamburguesas, pechuga de pollo, salmón con piel, cerdo, paninis y verduras asadas dentro de casa con tablas de precio, espacio, porciones y limpieza.",
-  "quickAnswer": "En esta sección reunimos 150 guías especializadas sobre técnicas específicas por alimento para lograr sellado Maillard jugoso en ribeye, entraña, hamburguesas, pechuga de pollo, salmón con piel, cerdo, paninis y verduras asadas dentro de casa. Comparamos parrillas eléctricas de George Foreman, Cuisinart, Hamilton Beach y Ninja según precio, espacio, porciones simultáneas y limpieza, junto a pinzas, termómetros y placas compatibles en Amazon Estados Unidos.",
-  "readingMinutes": 8,
+  "seoTitle": "Cortes, Carnes, Aves, Pescados y Verduras en Parrilla Eléctrica de Interior | parrillaencasa.com",
+  "metaDescription": "Guía de temperaturas, tiempos y elección de placa acanalada o plana para asar carnes, pollo, salmón, smash burgers y verduras en parrilla eléctrica.",
+  "excerpt": "Domina el grosor de corte, la temperatura interna segura y la secuencia de cocción para lograr hamburguesas crujientes, pechugas jugosas y pescados intactos en tu parrilla de interior.",
+  "quickAnswer": "Para asar sin errores en parrilla eléctrica, usa placa acanalada a 450–500 °F en carnes rojas (57 °C internos), contacto bilateral a 375–400 °F en pollo emparejado a 2 cm (74 °C) y plancha lisa bien precalentada para salmón y smash burgers. Seca siempre cada corte antes de apoyarlo.",
+  "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial apartment kitchen and indoor electric grill photography, Macro close-up shot with shallow depth of field (85mm f/2.8 lens): seared ribeye steak, salmon fillet with grill marks and charred asparagus cooking cleanly on a heated ribbed indoor electric grill plate, in a tidy apartment pantry shelf corner showing vertical compact appliance storage, warm golden-hour afternoon sunlight streaming into a modern apartment kitchen. Photorealistic brushed stainless steel, ceramic grill grates, wood and stone textures, no text, no letters, no brand logos, no watermarks.",
+    "prompt": "Corner-framed architectural interior shot with warm ambient daylight: realistic scene illustrating 'Cortes, Carnes, Aves, Pescados y Verduras en Parrilla Eléctrica de Interior' (como cocinar cortes carnes pollo salmon y verduras en parrilla electrica) for parrillaencasa.com, featuring equipment in deep navy blue with satin metallic trim, beside a neat storage shelf in a sunlit modern room, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cortes, Carnes, Aves, Pescados y Verduras en Parrilla Eléctrica de Interior"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Bienvenido al hub especializado de **Cortes, Carnes, Aves, Pescados y Verduras en Parrilla Eléctrica de Interior** en **ParrillaEnCasa.com**. Aquí reunimos nuestras **150 guías verificadas** sobre **técnicas específicas por alimento para lograr sellado Maillard jugoso en ribeye, entraña, hamburguesas, pechuga de pollo, salmón con piel, cerdo, paninis y verduras asadas dentro de casa**, organizadas sin canibalización para ayudarte a elegir e invertir mejor en **Amazon Estados Unidos (`amazon.com`)** o **Amazon España (`amazon.es`)**."
-    },
-    {
-      "type": "p",
-      "text": "Tanto si quieres comparar **[George Foreman vs Cuisinart vs Hamilton Beach vs Ninja](/comparativas-parrillas-electricas/george-foreman-vs-cuisinart-vs-hamilton-beach-vs-ninja-cual-elegir/)**, revisar las **[mejores parrillas sin humo para departamento](/parrillas-por-espacio-porciones-y-precio/mejores-parrillas-electricas-interior-sin-humo-departamento-amazon/)**, analizar la **[Ninja Sizzle GR101](/resenas-parrillas-electricas/ninja-sizzle-gr101-parrilla-sin-humo-resena-espacio-porciones-limpieza/)** o conseguir **[placas de repuesto y pinzas compatibles](/placas-de-repuesto-y-compatibilidad/placas-de-repuesto-cuisinart-gr-4np1p-y-waffles-gr-wafp-compatibilidad/)**, aquí tienes cada dato real antes de comprar."
+      "text": "Cocinar un filete de ribeye, una pechuga de pollo y un lomo de salmón con el mismo ajuste térmico garantiza un resultado mediocre: el pollo saldrá seco, el pescado se deshará contra las ranuras y la carne roja quedará grisácea. Ajustar la geometría de placa cambia el resultado por completo, como comprobamos al contrastar [hamburguesas clásicas en grill acanalado frente a smash burgers en placa plana](/cortes-carnes-aves-pescados-y-verduras/como-hacer-hamburguesas-clasicas-vs-smash-burgers-en-plancha-en-parrilla-de-contacto-george-foreman-y-cuisinart/)."
     },
     {
       "type": "h2",
-      "text": "Qué evaluamos en Cortes, Carnes, Aves, Pescados y Verduras en Parrilla Eléctrica de Interior"
+      "text": "Placa acanalada frente a plancha lisa y temperaturas internas exactas"
     },
     {
       "type": "p",
-      "text": "En las **150 guías** de esta sección respondemos los 4 pilares reales de compra en casa o departamento: **1) El rango de precio en Amazon EE. UU. (`USD`)**; **2) El espacio real en encimera y alacena**; **3) Cuántas porciones simultáneas caben sin hervir la carne**; y **4) Qué tan fácil es limpiar las placas (fijas vs desmontables al lavavajillas)**, además de las **pinzas, termómetros y placas de repuesto compatibles**."
+      "text": "La cara acanalada brilla en cortes con jugos abundantes (res, muslos de pollo, calabacín, pimientos), permitiendo que la grasa drene lejos del alimento y dibujando marcas tostadas. En cambio, la placa plana reversible de **Cuisinart GR-4NP1** / **GR-150P1** o **Ninja Sizzle GR101** maximiza la reacción de Maillard en **smash burgers**, vieiras y filetes de pescado delicado. Para no adivinar el centro, equipos con termómetro integrado permiten dominar técnicas como las de [hamburguesas y smash burgers en Ninja Foodi Smart XL usando sonda](/cortes-carnes-aves-pescados-y-verduras/como-hacer-hamburguesas-clasicas-vs-smash-burgers-en-plancha-en-ninja-foodi-smart-xl-con-sonda-termometro/), y si cocinas en espacios cerrados conviene aplicar el método de [hamburguesas en plancha sin generar humo en departamento](/cortes-carnes-aves-pescados-y-verduras/como-hacer-hamburguesas-clasicas-vs-smash-burgers-en-plancha-sin-generar-humo-en-cocina-de-departamento/)."
     },
     {
       "type": "table",
-      "caption": "Guías destacadas en Cortes, Carnes, Aves, Pescados y Verduras en Parrilla Eléctrica de Interior",
       "headers": [
-        "Guía / Comparativa Especializada",
-        "Enlace Directo"
+        "Alimento y grosor recomendado",
+        "Placa ideal",
+        "Temperatura de parrilla",
+        "Punto interno y tiempo estimado"
       ],
       "rows": [
         [
-          "Cómo Asar Ribeye, Bife Ancho y Lomo Fino Jugosos con Sellado Steakhouse en Parrilla Eléctrica",
-          "[Ver guía completa](/cortes-carnes-aves-pescados-y-verduras/como-hacer-ribeye-y-bife-ancho-jugoso-en-parrilla-electrica/)"
+          "Bife / Ribeye (2.5 cm)",
+          "Grill acanalado a máxima masa térmica",
+          "450 a 500 °F (Sear)",
+          "57 °C (135 °F) término medio / 6–8 min + 5 min reposo"
         ],
         [
-          "Cómo Preparar Entraña, Vacío y Picanha Tiernos en Parrilla Eléctrica Sin Endurecerlos en Parrilla de Contacto (George Foreman / Cuisinart Cerrada)",
-          "[Ver guía completa](/cortes-carnes-aves-pescados-y-verduras/como-asar-entrana-vacio-y-picanha-en-parrilla-electrica-en-parrilla-de-contacto-george-foreman-y-cuisinart/)"
+          "Pechuga de pollo (1.8–2 cm)",
+          "Contacto acanalado bilateral",
+          "375 a 400 °F",
+          "74 °C (165 °F) seguros / 5–7 min cerrada"
         ],
         [
-          "Cómo Preparar Entraña, Vacío y Picanha Tiernos en Parrilla Eléctrica Sin Endurecerlos en Modo Plancha Plana 180° (Cuisinart / Hamilton Beach)",
-          "[Ver guía completa](/cortes-carnes-aves-pescados-y-verduras/como-asar-entrana-vacio-y-picanha-en-parrilla-electrica-en-plancha-plana-180-grados-cuisinart-o-hamilton-beach/)"
+          "Salmón con piel (2.5 cm)",
+          "Plancha plana o grill bien engrasado",
+          "375 a 400 °F",
+          "55–60 °C (130–140 °F) / 4 min lado piel + 2 min"
         ],
         [
-          "Cómo Preparar Entraña, Vacío y Picanha Tiernos en Parrilla Eléctrica Sin Endurecerlos en Parrilla Abierta Sin Humo Ninja Sizzle a 500 °F",
-          "[Ver guía completa](/cortes-carnes-aves-pescados-y-verduras/como-asar-entrana-vacio-y-picanha-en-parrilla-electrica-en-parrilla-abierta-sin-humo-ninja-sizzle-500f/)"
-        ],
-        [
-          "Cómo Preparar Entraña, Vacío y Picanha Tiernos en Parrilla Eléctrica Sin Endurecerlos en Ninja Foodi Smart XL usando la Sonda Integrada",
-          "[Ver guía completa](/cortes-carnes-aves-pescados-y-verduras/como-asar-entrana-vacio-y-picanha-en-parrilla-electrica-en-ninja-foodi-smart-xl-con-sonda-termometro/)"
-        ],
-        [
-          "Cómo Preparar Entraña, Vacío y Picanha Tiernos en Parrilla Eléctrica Sin Endurecerlos controlando el Término Exacto con Termómetro Digital",
-          "[Ver guía completa](/cortes-carnes-aves-pescados-y-verduras/como-asar-entrana-vacio-y-picanha-en-parrilla-electrica-midiendo-el-punto-exacto-con-termometro-digital/)"
-        ],
-        [
-          "Cómo Preparar Entraña, Vacío y Picanha Tiernos en Parrilla Eléctrica Sin Endurecerlos volteando con Pinzas de Silicona Sin Perforar Jugos",
-          "[Ver guía completa](/cortes-carnes-aves-pescados-y-verduras/como-asar-entrana-vacio-y-picanha-en-parrilla-electrica-volteando-con-pinzas-de-silicona-sin-pinchar/)"
-        ],
-        [
-          "Cómo Preparar Entraña, Vacío y Picanha Tiernos en Parrilla Eléctrica Sin Endurecerlos con Cero Humo en Cocina de Departamento",
-          "[Ver guía completa](/cortes-carnes-aves-pescados-y-verduras/como-asar-entrana-vacio-y-picanha-en-parrilla-electrica-sin-generar-humo-en-cocina-de-departamento/)"
-        ],
-        [
-          "Cómo Preparar Entraña, Vacío y Picanha Tiernos en Parrilla Eléctrica Sin Endurecerlos evitando que Se Pegue al Antiadherente",
-          "[Ver guía completa](/cortes-carnes-aves-pescados-y-verduras/como-asar-entrana-vacio-y-picanha-en-parrilla-electrica-sin-que-se-pegue-en-placas-ceramicas-ni-teflon/)"
-        ],
-        [
-          "Cómo Preparar Entraña, Vacío y Picanha Tiernos en Parrilla Eléctrica Sin Endurecerlos ajustando los Minutos según el Grosor del Corte",
-          "[Ver guía completa](/cortes-carnes-aves-pescados-y-verduras/como-asar-entrana-vacio-y-picanha-en-parrilla-electrica-calculando-tiempos-por-grosor-del-corte/)"
-        ],
-        [
-          "Cómo Preparar Entraña, Vacío y Picanha Tiernos en Parrilla Eléctrica Sin Endurecerlos en Recetas Saludables y Rápidas de 20 Minutos",
-          "[Ver guía completa](/cortes-carnes-aves-pescados-y-verduras/como-asar-entrana-vacio-y-picanha-en-parrilla-electrica-para-almuerzos-saludables-y-cenas-en-20-minutos/)"
-        ],
-        [
-          "Hamburguesas Clásicas en Grill Acanalado vs Smash Burgers Crujientes en Placa Plana en Parrilla de Contacto (George Foreman / Cuisinart Cerrada)",
-          "[Ver guía completa](/cortes-carnes-aves-pescados-y-verduras/como-hacer-hamburguesas-clasicas-vs-smash-burgers-en-plancha-en-parrilla-de-contacto-george-foreman-y-cuisinart/)"
-        ],
-        [
-          "Hamburguesas Clásicas en Grill Acanalado vs Smash Burgers Crujientes en Placa Plana en Modo Plancha Plana 180° (Cuisinart / Hamilton Beach)",
-          "[Ver guía completa](/cortes-carnes-aves-pescados-y-verduras/como-hacer-hamburguesas-clasicas-vs-smash-burgers-en-plancha-en-plancha-plana-180-grados-cuisinart-o-hamilton-beach/)"
-        ],
-        [
-          "Hamburguesas Clásicas en Grill Acanalado vs Smash Burgers Crujientes en Placa Plana en Parrilla Abierta Sin Humo Ninja Sizzle a 500 °F",
-          "[Ver guía completa](/cortes-carnes-aves-pescados-y-verduras/como-hacer-hamburguesas-clasicas-vs-smash-burgers-en-plancha-en-parrilla-abierta-sin-humo-ninja-sizzle-500f/)"
-        ],
-        [
-          "Hamburguesas Clásicas en Grill Acanalado vs Smash Burgers Crujientes en Placa Plana en Ninja Foodi Smart XL usando la Sonda Integrada",
-          "[Ver guía completa](/cortes-carnes-aves-pescados-y-verduras/como-hacer-hamburguesas-clasicas-vs-smash-burgers-en-plancha-en-ninja-foodi-smart-xl-con-sonda-termometro/)"
-        ],
-        [
-          "Hamburguesas Clásicas en Grill Acanalado vs Smash Burgers Crujientes en Placa Plana controlando el Término Exacto con Termómetro Digital",
-          "[Ver guía completa](/cortes-carnes-aves-pescados-y-verduras/como-hacer-hamburguesas-clasicas-vs-smash-burgers-en-plancha-midiendo-el-punto-exacto-con-termometro-digital/)"
+          "Espárragos y calabacín (1 cm)",
+          "Grill acanalado o plana abierta",
+          "375 a 400 °F",
+          "Tiernos con borde marcado / 4–6 min"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Regla clave de espacio, limpieza y voltaje en Amazon EE. UU.",
-      "text": "Antes de comprar en Amazon.com, mide siempre el ancho y alto libre bajo tus gabinetes superiores (18 pulgadas estándar) y confirma si el modelo funciona a 110V–120V si planeas llevarlo a un país de red eléctrica de 220V."
+      ],
+      "caption": "Guía técnica de temperaturas, placas y tiempos para las proteínas y guarniciones más habituales"
     },
     {
       "type": "h2",
-      "text": "Cómo elegir tu parrilla y accesorios en 3 pasos"
+      "text": "Secuencia ordenada para asar un menú completo en una sola sesión"
     },
     {
-      "type": "ol",
+      "type": "steps",
       "items": [
-        "**Define tu espacio y porciones reales:** si cocinas para 1 o 2 personas en cocina pequeña, una **[George Foreman GRP4842P](/resenas-parrillas-electricas/george-foreman-grp4842p-5-porciones-placas-desmontables-resena/)** compacta de guardado vertical basta; para 4 a 8 porciones elige la **[Cuisinart GR-4NP1 180°](/resenas-parrillas-electricas/cuisinart-gr-4np1-griddler-5-en-1-resena-placas-y-limpieza/)** o la **[Ninja Sizzle GR101](/resenas-parrillas-electricas/ninja-sizzle-gr101-parrilla-sin-humo-resena-espacio-porciones-limpieza/)**.",
-        "**Prioriza placas desmontables si buscas limpieza rápida:** sacar las placas en frío y meterlas al lavavajillas ahorra minutos cada noche frente a limpiar placas fijas con cable unido.",
-        "**Protege el antiadherente desde el día uno:** usa siempre **[pinzas de silicona (600 °F)](/pinzas-termometros-y-accesorios-parrilla/mejores-pinzas-de-silicona-y-utensilios-para-parrilla-antiadherente/)**, **[termómetro digital](/pinzas-termometros-y-accesorios-parrilla/mejores-termometros-digitales-e-inalambricos-parrilla-interior/)** y aceite de aguacate en pulverizador sin lecitina."
+        {
+          "name": "Comienza por las verduras firmes",
+          "text": "Asa primero pimientos, cebollas o calabacines con una pizca de aceite de aguacate para no impregnarlas de jugos de carne."
+        },
+        {
+          "name": "Continúa con aves o pescados blancos",
+          "text": "Limpia rápidamente con papel absorbente y cocina el salmón o pechugas a temperatura media-alta (**375–400 °F**)."
+        },
+        {
+          "name": "Sube al máximo para sellar carnes rojas",
+          "text": "Lleva la parrilla a **450–500 °F** al final para sellar bife o smash burgers sin que el humo previo contamine los vegetales."
+        },
+        {
+          "name": "Respeta el reposo sobre tabla cálida",
+          "text": "Deja reposar los cortes gruesos durante **5 minutos** cubiertos sin apretar para redistribuir los jugos internos antes de filetear."
+        }
       ]
     },
     {
+      "type": "h2",
+      "text": "El secreto del grosor homogéneo en pechugas y filetes"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Una pechuga de pollo entera tiene un extremo de 3.5 cm y una punta de apenas 1 cm. Ábrela en corte mariposa o golpéala suave bajo film hasta igualar 1.8–2 cm: así la placa flotante contactará toda la superficie a la vez y evitarás bordes resecos.",
+      "title": "Uniformidad mecánica antes de encender la parrilla"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA compare dos modelos según los centímetros de tu cocina y cuántas porciones cocinas? Pregúntale gratis ahora."
+      "text": "Consulta el Asesor IA para emparejar tu estilo de cocina con la parrilla adecuada o verifica el stock y modelos disponibles en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué marcas principales analizamos en Cortes, Carnes, Aves, Pescados y Verduras en Parrilla Eléctrica de Interior?",
-      "a": "Evaluamos los modelos más vendidos de Amazon Estados Unidos en George Foreman (2, 4, 5 y 15 porciones, serie Evolve y Smokeless), Cuisinart (Griddler GR-4NP1, GR-5B, GR-6S, Deluxe GR-150P1 y Elite), Hamilton Beach (25361 Searing, 38546 3-en-1, Durathon y Panini) y Ninja (Sizzle GR101 y Foodi Smart XL FG551/IG651/AG301)."
+      "q": "¿Cómo evitar que la piel del salmón se pegue al darle la vuelta?",
+      "a": "Precalienta bien la placa plana (o grill aceitado ligeramente con aceite de aguacate), seca la piel con papel absorbente antes de apoyar y no intentes mover el filete durante los primeros 3 a 4 minutos: cuando la piel se tueste, se soltará sola de la superficie."
     },
     {
-      "q": "¿Las pinzas de silicona y los termómetros sirven para todas las marcas?",
-      "a": "Sí, al 100 %. Pinzas con punta de silicona como OXO Good Grips (9\" y 12\") y termómetros digitales instantáneos o inalámbricos como ThermoPro TP19H / TempSpike funcionan en cualquier parrilla. En cambio, las placas de repuesto y mallas antisalpicaduras sí deben coincidir con el código exacto de tu modelo."
+      "q": "¿Qué cortes de res dan mejor resultado en parrillas de 450 a 500 °F?",
+      "a": "Los cortes con buena infiltración y grosor parejo entre 2 y 3 cm, como ribeye, bife de chorizo (New York strip), entraña o picaña en medallones, aprovechan mejor los golpes de calor de 450–500 °F sin resecarse en el centro."
     },
     {
-      "q": "¿Puedo conectar una parrilla comprada en Amazon Estados Unidos en países de 220V?",
-      "a": "Las parrillas de Amazon.com están fabricadas para 110V–120V ~ 60 Hz y consumen entre 800 W y 1.800 W. Si vives en un país con red de 220V (como Perú, Chile, Argentina o España), necesitas un transformador reductor de potencia acorde (generalmente 2000 W a 3000 W) o usar el selector hacia Amazon.es en nuestras tarjetas."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Best Sellers in Contact Grills & Electric Indoor Grills",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Contact-Grills/zgbs/kitchen/13838471"
-    },
-    {
-      "label": "USDA Safe Minimum Internal Temperature Chart",
-      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
+      "q": "¿Se pueden poner pechugas o hamburguesas congeladas directo en la parrilla eléctrica?",
+      "a": "No es recomendable para cortes gruesos: el exterior se quema o suelta agua en exceso formando vapor mientras el interior permanece crudo. Descongela en refrigeración la noche previa y seca la superficie antes de asar para lograr sellado limpio."
     }
   ],
   "related": [
-    "/cortes-carnes-aves-pescados-y-verduras/como-hacer-ribeye-y-bife-ancho-jugoso-en-parrilla-electrica/",
-    "/cortes-carnes-aves-pescados-y-verduras/como-asar-entrana-vacio-y-picanha-en-parrilla-electrica-en-parrilla-de-contacto-george-foreman-y-cuisinart/",
-    "/cortes-carnes-aves-pescados-y-verduras/como-asar-entrana-vacio-y-picanha-en-parrilla-electrica-en-plancha-plana-180-grados-cuisinart-o-hamilton-beach/",
-    "/cortes-carnes-aves-pescados-y-verduras/como-asar-entrana-vacio-y-picanha-en-parrilla-electrica-en-parrilla-abierta-sin-humo-ninja-sizzle-500f/"
+    "/cortes-carnes-aves-pescados-y-verduras/como-hacer-hamburguesas-clasicas-vs-smash-burgers-en-plancha-en-parrilla-de-contacto-george-foreman-y-cuisinart/",
+    "/cortes-carnes-aves-pescados-y-verduras/como-hacer-hamburguesas-clasicas-vs-smash-burgers-en-plancha-en-ninja-foodi-smart-xl-con-sonda-termometro/",
+    "/cortes-carnes-aves-pescados-y-verduras/como-hacer-hamburguesas-clasicas-vs-smash-burgers-en-plancha-sin-generar-humo-en-cocina-de-departamento/",
+    "/cortes-carnes-aves-pescados-y-verduras/como-hacer-hamburguesas-clasicas-vs-smash-burgers-en-plancha-para-almuerzos-saludables-y-cenas-en-20-minutos/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": "/img/ambiente/cat-cortes-carnes-aves-pescados-y-verduras.webp"
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/cortes-carnes-aves-pescados-y-verduras.webp"
 }

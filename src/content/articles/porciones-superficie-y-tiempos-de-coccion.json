@@ -3,163 +3,117 @@
   "pillar": "porciones-superficie-y-tiempos-de-coccion",
   "path": "/porciones-superficie-y-tiempos-de-coccion/",
   "isPillar": true,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "porciones reales superficie sq in y tiempos de coccion parrilla electrica",
   "title": "Porciones Reales (sq in), Superficie Útil y Tiempos de Cocción en Parrilla Eléctrica",
-  "seoTitle": "Porciones Reales (sq in), Superficie Útil y Tiempos de Cocción en Parrilla Eléctrica | ParrillaEnCasa.com",
-  "metaDescription": "Guía completa sobre equivalencia real entre pulgadas cuadradas y número de hamburguesas, pechugas o cortes simultáneos, tiempos en parrilla de contacto vs abierta, precalentamiento óptimo y reposo de jugos. Compara George Foreman, Cuisinart, Hamilton Beach y Ninja en Amazon EE. UU.",
-  "excerpt": "Explora 150 guías sobre equivalencia real entre pulgadas cuadradas y número de hamburguesas, pechugas o cortes simultáneos, tiempos en parrilla de contacto vs abierta, precalentamiento óptimo y reposo de jugos con tablas de precio, espacio, porciones y limpieza.",
-  "quickAnswer": "En esta sección reunimos 150 guías especializadas sobre equivalencia real entre pulgadas cuadradas y número de hamburguesas, pechugas o cortes simultáneos, tiempos en parrilla de contacto vs abierta, precalentamiento óptimo y reposo de jugos. Comparamos parrillas eléctricas de George Foreman, Cuisinart, Hamilton Beach y Ninja según precio, espacio, porciones simultáneas y limpieza, junto a pinzas, termómetros y placas compatibles en Amazon Estados Unidos.",
-  "readingMinutes": 8,
+  "seoTitle": "Porciones Reales (sq in), Superficie Útil y Tiempos de Cocción en Parrilla Eléctrica | parrillaencasa.com",
+  "metaDescription": "Convierte las pulgadas cuadradas (sq in) en porciones reales de carne, compara tiempos de contacto vs abierta y domina el precalentamiento sin hervir cortes.",
+  "excerpt": "Calcula cuántas pechugas o hamburguesas caben sin amontonarse desde 40 hasta 240 sq in y ajusta los minutos de precalentamiento para lograr marcas nítidas en cada tanda.",
+  "quickAnswer": "Un margen real de separación exige 36–60 sq in para 1–2 cortes, 72–118 sq in para 3–4 porciones y 200–240 sq in para 6–10 piezas simultáneas. Precalienta de 3 minutos en unidades compactas a 8–10 minutos en placas XL para lograr sellado nítido.",
+  "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial apartment kitchen and indoor electric grill photography, Oblique countertop tabletop photography with soft background bokeh and crisp grill textures: overhead flat-lay showing exact portion spacing of burgers, chicken fillets and vegetables on an indoor electric grill grate, on a warm walnut butcher block island with measuring tape and spice jars, warm inviting dinner-prep ambient illumination with authentic contrast. Photorealistic brushed stainless steel, ceramic grill grates, wood and stone textures, no text, no letters, no brand logos, no watermarks.",
+    "prompt": "Diagonal isometric product-in-use composition in modern home setting: realistic scene illustrating 'Porciones Reales (sq in), Superficie Útil y Tiempos de Cocción en Parrilla Eléctrica' (porciones reales superficie sq in y tiempos de coccion parrilla electrica) for parrillaencasa.com, featuring equipment in matte charcoal black with brushed aluminum accents, inside a bright contemporary apartment with minimalist decor, soft overcast window light with rich matte contrast. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Porciones Reales (sq in), Superficie Útil y Tiempos de Cocción en Parrilla Eléctrica"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Bienvenido al hub especializado de **Porciones Reales (sq in), Superficie Útil y Tiempos de Cocción en Parrilla Eléctrica** en **ParrillaEnCasa.com**. Aquí reunimos nuestras **150 guías verificadas** sobre **equivalencia real entre pulgadas cuadradas y número de hamburguesas, pechugas o cortes simultáneos, tiempos en parrilla de contacto vs abierta, precalentamiento óptimo y reposo de jugos**, organizadas sin canibalización para ayudarte a elegir e invertir mejor en **Amazon Estados Unidos (`amazon.com`)** o **Amazon España (`amazon.es`)**."
-    },
-    {
-      "type": "p",
-      "text": "Tanto si quieres comparar **[George Foreman vs Cuisinart vs Hamilton Beach vs Ninja](/comparativas-parrillas-electricas/george-foreman-vs-cuisinart-vs-hamilton-beach-vs-ninja-cual-elegir/)**, revisar las **[mejores parrillas sin humo para departamento](/parrillas-por-espacio-porciones-y-precio/mejores-parrillas-electricas-interior-sin-humo-departamento-amazon/)**, analizar la **[Ninja Sizzle GR101](/resenas-parrillas-electricas/ninja-sizzle-gr101-parrilla-sin-humo-resena-espacio-porciones-limpieza/)** o conseguir **[placas de repuesto y pinzas compatibles](/placas-de-repuesto-y-compatibilidad/placas-de-repuesto-cuisinart-gr-4np1p-y-waffles-gr-wafp-compatibilidad/)**, aquí tienes cada dato real antes de comprar."
+      "text": "Cuando lees \"capacidad para 5 porciones\" en la caja de una parrilla eléctrica y luego intentas acomodar cuatro filetes de res o cuatro pechugas enteras sin tocarse entre sí, descubres rápido que la matemática comercial no coincide con una cena real. Para evitar que la carne suelte agua y se hierva en lugar de dorarse, conviene entender la [diferencia de tiempos entre parrilla de contacto y abierta para 4 a 8 personas](/porciones-superficie-y-tiempos-de-coccion/diferencia-de-tiempo-entre-parrilla-de-contacto-y-abierta-al-preparar-parrillada-para-4-a-8-personas/)."
     },
     {
       "type": "h2",
-      "text": "Qué evaluamos en Porciones Reales"
+      "text": "Conversión real de pulgadas cuadradas (sq in) a cortes de carne y precalentamiento"
     },
     {
       "type": "p",
-      "text": "En las **150 guías** de esta sección respondemos los 4 pilares reales de compra en casa o departamento: **1) El rango de precio en Amazon EE. UU. (`USD`)**; **2) El espacio real en encimera y alacena**; **3) Cuántas porciones simultáneas caben sin hervir la carne**; y **4) Qué tan fácil es limpiar las placas (fijas vs desmontables al lavavajillas)**, además de las **pinzas, termómetros y placas de repuesto compatibles**."
+      "text": "La regla práctica exige dejar unos **2 cm** libres alrededor de cada pieza para que escape el vapor. Una unidad de **36–40 sq in** (**George Foreman GRS040B**) rinde para **2 hamburguesas** o **1 pechuga abierta**; subir a **72–118 sq in** (**GRP4842P**, **GRP4800R**, **Hamilton Beach 25361**) permite cocinar **3 a 4 cortes** reales en una tanda; y alcanzar **200–240 sq in** (**Cuisinart GR-4NP1** / **GR-150P1** abiertas a 180° o **Foreman GGR240S**) habilita **6 a 8+ porciones** simultáneas. Respecto al reloj, mientras una prensa pequeña calienta en **3 minutos**, conviene revisar [cuánto precalentar realmente en parrillas XL de 140 a 240 sq in](/porciones-superficie-y-tiempos-de-coccion/cuanto-tiempo-precalentar-la-parrilla-antes-de-poner-la-carne-en-parrilla-xl-de-140-a-240-sq-in/) y ajustar la espera al preparar [meal prep diario de pechugas de pollo y filetes](/porciones-superficie-y-tiempos-de-coccion/cuanto-tiempo-precalentar-la-parrilla-antes-de-poner-la-carne-al-asar-pechugas-de-pollo-y-filetes-diarios/)."
     },
     {
       "type": "table",
-      "caption": "Guías destacadas en Porciones Reales",
       "headers": [
-        "Guía / Comparativa Especializada",
-        "Enlace Directo"
+        "Rango de superficie (sq in)",
+        "Capacidad real sin amontonar",
+        "Precalentamiento óptimo",
+        "Tiempo pechuga (2 cm grosor)"
       ],
       "rows": [
         [
-          "¿Cuántas Porciones Caben Realmente a la Vez en una Parrilla Eléctrica? Tabla Real de Pulgadas Cuadradas (sq in)",
-          "[Ver guía completa](/porciones-superficie-y-tiempos-de-coccion/cuantas-porciones-caben-realmente-en-parrilla-electrica-tabla-sq-in/)"
+          "36 a 60 sq in (compactas)",
+          "1 a 2 cortes medianos o 2 paninis",
+          "3 a 4 minutos",
+          "4 a 6 min (contacto bilateral)"
         ],
         [
-          "Parrilla de Contacto vs Parrilla Abierta: Por Qué Tarda la Mitad de Tiempo y Cuándo Conviene en Parrillas Compactas de 36 a 60 sq in (2–4 Porciones)",
-          "[Ver guía completa](/porciones-superficie-y-tiempos-de-coccion/diferencia-de-tiempo-entre-parrilla-de-contacto-y-abierta-en-parrilla-pequena-de-36-a-60-sq-in/)"
+          "72 a 118 sq in (familia media)",
+          "3 a 4 pechugas o 4 hamburguesas",
+          "5 a 7 minutos",
+          "5 a 7 min (contacto) / 8–10 min (abierta)"
         ],
         [
-          "Parrilla de Contacto vs Parrilla Abierta: Por Qué Tarda la Mitad de Tiempo y Cuándo Conviene en Parrillas Medianas de 72 a 120 sq in (5–6 Porciones)",
-          "[Ver guía completa](/porciones-superficie-y-tiempos-de-coccion/diferencia-de-tiempo-entre-parrilla-de-contacto-y-abierta-en-parrilla-mediana-de-72-a-120-sq-in/)"
+          "140 a 180 sq in (sellado XL)",
+          "4 a 6 filetes o salmón + guarnición",
+          "7 a 9 minutos",
+          "8 a 11 min volteando a mitad de cocción"
         ],
         [
-          "Parrilla de Contacto vs Parrilla Abierta: Por Qué Tarda la Mitad de Tiempo y Cuándo Conviene en Parrillas Familiares de 140 a 240 sq in (6–8+ Porciones)",
-          "[Ver guía completa](/porciones-superficie-y-tiempos-de-coccion/diferencia-de-tiempo-entre-parrilla-de-contacto-y-abierta-en-parrilla-xl-de-140-a-240-sq-in/)"
-        ],
-        [
-          "Parrilla de Contacto vs Parrilla Abierta: Por Qué Tarda la Mitad de Tiempo y Cuándo Conviene en Modelos de Contacto George Foreman",
-          "[Ver guía completa](/porciones-superficie-y-tiempos-de-coccion/diferencia-de-tiempo-entre-parrilla-de-contacto-y-abierta-en-modelos-george-foreman-de-contacto/)"
-        ],
-        [
-          "Parrilla de Contacto vs Parrilla Abierta: Por Qué Tarda la Mitad de Tiempo y Cuándo Conviene en Cuisinart Griddler (Cerrada y a 180°)",
-          "[Ver guía completa](/porciones-superficie-y-tiempos-de-coccion/diferencia-de-tiempo-entre-parrilla-de-contacto-y-abierta-en-cuisinart-griddler-cerrada-y-180-grados/)"
-        ],
-        [
-          "Parrilla de Contacto vs Parrilla Abierta: Por Qué Tarda la Mitad de Tiempo y Cuándo Conviene en Hamilton Beach Searing Grill a 450 °F",
-          "[Ver guía completa](/porciones-superficie-y-tiempos-de-coccion/diferencia-de-tiempo-entre-parrilla-de-contacto-y-abierta-en-hamilton-beach-indoor-searing-450f/)"
-        ],
-        [
-          "Parrilla de Contacto vs Parrilla Abierta: Por Qué Tarda la Mitad de Tiempo y Cuándo Conviene en Ninja Sizzle y Foodi Smart XL a 500 °F",
-          "[Ver guía completa](/porciones-superficie-y-tiempos-de-coccion/diferencia-de-tiempo-entre-parrilla-de-contacto-y-abierta-en-ninja-sizzle-y-foodi-smart-xl-500f/)"
-        ],
-        [
-          "Parrilla de Contacto vs Parrilla Abierta: Por Qué Tarda la Mitad de Tiempo y Cuándo Conviene al Preparar Hamburguesas Caseras de 150 g",
-          "[Ver guía completa](/porciones-superficie-y-tiempos-de-coccion/diferencia-de-tiempo-entre-parrilla-de-contacto-y-abierta-al-cocinar-hamburguesas-caseras-de-150g/)"
-        ],
-        [
-          "Parrilla de Contacto vs Parrilla Abierta: Por Qué Tarda la Mitad de Tiempo y Cuándo Conviene al Preparar Meal Prep de Pollo y Filetes",
-          "[Ver guía completa](/porciones-superficie-y-tiempos-de-coccion/diferencia-de-tiempo-entre-parrilla-de-contacto-y-abierta-al-asar-pechugas-de-pollo-y-filetes-diarios/)"
-        ],
-        [
-          "Parrilla de Contacto vs Parrilla Abierta: Por Qué Tarda la Mitad de Tiempo y Cuándo Conviene al Organizar una Reunión Familiar en Casa",
-          "[Ver guía completa](/porciones-superficie-y-tiempos-de-coccion/diferencia-de-tiempo-entre-parrilla-de-contacto-y-abierta-al-preparar-parrillada-para-4-a-8-personas/)"
-        ],
-        [
-          "Cuánto Precalentar Realmente la Parrilla (5 vs 10 Minutos) para Lograr Marcas Negras en Parrillas Compactas de 36 a 60 sq in (2–4 Porciones)",
-          "[Ver guía completa](/porciones-superficie-y-tiempos-de-coccion/cuanto-tiempo-precalentar-la-parrilla-antes-de-poner-la-carne-en-parrilla-pequena-de-36-a-60-sq-in/)"
-        ],
-        [
-          "Cuánto Precalentar Realmente la Parrilla (5 vs 10 Minutos) para Lograr Marcas Negras en Parrillas Medianas de 72 a 120 sq in (5–6 Porciones)",
-          "[Ver guía completa](/porciones-superficie-y-tiempos-de-coccion/cuanto-tiempo-precalentar-la-parrilla-antes-de-poner-la-carne-en-parrilla-mediana-de-72-a-120-sq-in/)"
-        ],
-        [
-          "Cuánto Precalentar Realmente la Parrilla (5 vs 10 Minutos) para Lograr Marcas Negras en Parrillas Familiares de 140 a 240 sq in (6–8+ Porciones)",
-          "[Ver guía completa](/porciones-superficie-y-tiempos-de-coccion/cuanto-tiempo-precalentar-la-parrilla-antes-de-poner-la-carne-en-parrilla-xl-de-140-a-240-sq-in/)"
-        ],
-        [
-          "Cuánto Precalentar Realmente la Parrilla (5 vs 10 Minutos) para Lograr Marcas Negras en Modelos de Contacto George Foreman",
-          "[Ver guía completa](/porciones-superficie-y-tiempos-de-coccion/cuanto-tiempo-precalentar-la-parrilla-antes-de-poner-la-carne-en-modelos-george-foreman-de-contacto/)"
-        ],
-        [
-          "Cuánto Precalentar Realmente la Parrilla (5 vs 10 Minutos) para Lograr Marcas Negras en Cuisinart Griddler (Cerrada y a 180°)",
-          "[Ver guía completa](/porciones-superficie-y-tiempos-de-coccion/cuanto-tiempo-precalentar-la-parrilla-antes-de-poner-la-carne-en-cuisinart-griddler-cerrada-y-180-grados/)"
+          "200 a 240 sq in (180° / pedestal)",
+          "6 a 10 porciones simultáneas",
+          "8 a 10 minutos",
+          "9 a 12 min según zona térmica seleccionada"
         ]
-      ]
-    },
-    {
-      "type": "callout",
-      "variant": "etiqueta",
-      "title": "Regla clave de espacio, limpieza y voltaje en Amazon EE. UU.",
-      "text": "Antes de comprar en Amazon.com, mide siempre el ancho y alto libre bajo tus gabinetes superiores (18 pulgadas estándar) y confirma si el modelo funciona a 110V–120V si planeas llevarlo a un país de red eléctrica de 220V."
+      ],
+      "caption": "Equivalencia de superficie útil, precalentamiento recomendado y capacidad real por tanda"
     },
     {
       "type": "h2",
-      "text": "Cómo elegir tu parrilla y accesorios en 3 pasos"
+      "text": "Claves físicas para no perder temperatura al cargar la parrilla"
     },
     {
-      "type": "ol",
+      "type": "ul",
       "items": [
-        "**Define tu espacio y porciones reales:** si cocinas para 1 o 2 personas en cocina pequeña, una **[George Foreman GRP4842P](/resenas-parrillas-electricas/george-foreman-grp4842p-5-porciones-placas-desmontables-resena/)** compacta de guardado vertical basta; para 4 a 8 porciones elige la **[Cuisinart GR-4NP1 180°](/resenas-parrillas-electricas/cuisinart-gr-4np1-griddler-5-en-1-resena-placas-y-limpieza/)** o la **[Ninja Sizzle GR101](/resenas-parrillas-electricas/ninja-sizzle-gr101-parrilla-sin-humo-resena-espacio-porciones-limpieza/)**.",
-        "**Prioriza placas desmontables si buscas limpieza rápida:** sacar las placas en frío y meterlas al lavavajillas ahorra minutos cada noche frente a limpiar placas fijas con cable unido.",
-        "**Protege el antiadherente desde el día uno:** usa siempre **[pinzas de silicona (600 °F)](/pinzas-termometros-y-accesorios-parrilla/mejores-pinzas-de-silicona-y-utensilios-para-parrilla-antiadherente/)**, **[termómetro digital](/pinzas-termometros-y-accesorios-parrilla/mejores-termometros-digitales-e-inalambricos-parrilla-interior/)** y aceite de aguacate en pulverizador sin lecitina."
+        "**Atempera la carne 20 minutos antes:** poner filetes recién salidos del refrigerador a **4 °C** desploma la temperatura de la placa.",
+        "**Respeta la luz indicadora como mínimo, no como techo:** espera **2 minutos extra** tras apagarse el piloto en placas gruesas para estabilizar el calor.",
+        "**No presiones la tapa con la mano:** deja que la bisagra flotante apoye su propio peso para no exprimir los jugos internos.",
+        "**Divide carnes y verduras por zona:** en equipos de **240 sq in** o doble termostato (**GR-150P1**), reserva un lado para guarniciones más suaves."
       ]
     },
     {
+      "type": "h2",
+      "text": "Contacto bilateral frente a parrilla abierta en tiempos totales de cena"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "Una parrilla de contacto sella ambas caras al mismo tiempo y termina un filete en la mitad de minutos que una placa abierta; sin embargo, al abrir un Griddler a 180° duplicas el área útil total, compensando el volteo cuando cocinas para seis o más invitados.",
+      "title": "Velocidad por pieza frente a volumen por tanda"
+    },
+    {
       "type": "cta",
-      "text": "¿Quieres que nuestro Asesor IA compare dos modelos según los centímetros de tu cocina y cuántas porciones cocinas? Pregúntale gratis ahora."
+      "text": "Calcula tu superficie ideal con el Asesor IA de la web o consulta las medidas exactas y stock vigente en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Qué marcas principales analizamos en Porciones Reales?",
-      "a": "Evaluamos los modelos más vendidos de Amazon Estados Unidos en George Foreman (2, 4, 5 y 15 porciones, serie Evolve y Smokeless), Cuisinart (Griddler GR-4NP1, GR-5B, GR-6S, Deluxe GR-150P1 y Elite), Hamilton Beach (25361 Searing, 38546 3-en-1, Durathon y Panini) y Ninja (Sizzle GR101 y Foodi Smart XL FG551/IG651/AG301)."
+      "q": "¿Por qué 3 minutos de precalentamiento no bastan para un ribeye grueso?",
+      "a": "Las resistencias alcanzan su consigna rápida cerca de los 3 minutos, pero el cuerpo de aluminio fundido de las placas aún no ha acumulado suficiente masa térmica. Para sellar cortes gruesos de res sin que hiervan, 7 a 10 minutos aseguran recuperación inmediata al contacto."
     },
     {
-      "q": "¿Las pinzas de silicona y los termómetros sirven para todas las marcas?",
-      "a": "Sí, al 100 %. Pinzas con punta de silicona como OXO Good Grips (9\" y 12\") y termómetros digitales instantáneos o inalámbricos como ThermoPro TP19H / TempSpike funcionan en cualquier parrilla. En cambio, las placas de repuesto y mallas antisalpicaduras sí deben coincidir con el código exacto de tu modelo."
+      "q": "¿Cuántas hamburguesas reales caben a la vez en 240 sq in?",
+      "a": "Sobre 240 sq in reales (como en una Cuisinart GR-150P1 abierta a 180° o una George Foreman GGR240S circular) caben entre 8 y 10 hamburguesas estándar de unos 10 cm de diámetro dejando separación mínima para darles la vuelta sin aplastarlas."
     },
     {
-      "q": "¿Puedo conectar una parrilla comprada en Amazon Estados Unidos en países de 220V?",
-      "a": "Las parrillas de Amazon.com están fabricadas para 110V–120V ~ 60 Hz y consumen entre 800 W y 1.800 W. Si vives en un país con red de 220V (como Perú, Chile, Argentina o España), necesitas un transformador reductor de potencia acorde (generalmente 2000 W a 3000 W) o usar el selector hacia Amazon.es en nuestras tarjetas."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Best Sellers in Contact Grills & Electric Indoor Grills",
-      "url": "https://www.amazon.com/Best-Sellers-Kitchen-Dining-Contact-Grills/zgbs/kitchen/13838471"
-    },
-    {
-      "label": "USDA Safe Minimum Internal Temperature Chart",
-      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
+      "q": "¿Cerrar la tapa en una parrilla de contacto reseca o aplasta las hamburguesas?",
+      "a": "No debería si la parrilla cuenta con bisagra flotante bien calibrada (como en Cuisinart Griddler o George Foreman GRP4842P); el problema ocurre cuando el usuario presiona manualmente la tapa hacia abajo, exprimiendo la grasa líquida de la carne molida."
     }
   ],
   "related": [
-    "/porciones-superficie-y-tiempos-de-coccion/cuantas-porciones-caben-realmente-en-parrilla-electrica-tabla-sq-in/",
-    "/porciones-superficie-y-tiempos-de-coccion/diferencia-de-tiempo-entre-parrilla-de-contacto-y-abierta-en-parrilla-pequena-de-36-a-60-sq-in/",
-    "/porciones-superficie-y-tiempos-de-coccion/diferencia-de-tiempo-entre-parrilla-de-contacto-y-abierta-en-parrilla-mediana-de-72-a-120-sq-in/",
-    "/porciones-superficie-y-tiempos-de-coccion/diferencia-de-tiempo-entre-parrilla-de-contacto-y-abierta-en-parrilla-xl-de-140-a-240-sq-in/"
+    "/porciones-superficie-y-tiempos-de-coccion/diferencia-de-tiempo-entre-parrilla-de-contacto-y-abierta-al-preparar-parrillada-para-4-a-8-personas/",
+    "/porciones-superficie-y-tiempos-de-coccion/cuanto-tiempo-precalentar-la-parrilla-antes-de-poner-la-carne-en-parrilla-xl-de-140-a-240-sq-in/",
+    "/porciones-superficie-y-tiempos-de-coccion/cuanto-tiempo-precalentar-la-parrilla-antes-de-poner-la-carne-en-hamilton-beach-indoor-searing-450f/",
+    "/porciones-superficie-y-tiempos-de-coccion/cuanto-tiempo-precalentar-la-parrilla-antes-de-poner-la-carne-al-asar-pechugas-de-pollo-y-filetes-diarios/"
   ],
-  "datePublished": "2026-11-24",
-  "dateModified": "2026-11-24",
-  "imageUrl": "/img/ambiente/cat-porciones-superficie-y-tiempos-de-coccion.webp"
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/porciones-superficie-y-tiempos-de-coccion.webp"
 }
