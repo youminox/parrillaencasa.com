@@ -121,8 +121,14 @@ export default function Footer() {
       <div className="mt-8 border-t border-white/10">
         <div className="wrap flex flex-col gap-3 py-6 text-xs text-white/55 md:flex-row md:items-center md:justify-between">
           <p>
-            © 2026 parrillaencasa.com · {LEGAL_OWNER} ({LEGAL_LOCATION}) ·{" "}
-            {LEGAL_EMAIL}
+            © 2026 parrillaencasa.com · Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="text-white font-semibold underline decoration-[#f97316]/70 underline-offset-2 hover:text-[#fdba74] transition-colors"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
           </p>
           <nav className="flex flex-wrap gap-x-5 gap-y-2" aria-label="Legal">
             <Link href="/sobre-nosotros/" className="hover:text-white">

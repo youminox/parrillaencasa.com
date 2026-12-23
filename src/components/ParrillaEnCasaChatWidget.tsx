@@ -479,6 +479,17 @@ export default function ParrillaEnCasaChatWidget() {
                 {m.role === "assistant" &&
                   m.recommendedProducts &&
                   m.recommendedProducts.length > 0 && (
+                    <div className="space-y-2 pl-1">
+                      {m.recommendedProducts.map((prod) => {
+                        const prodUrl = region === "US" ? prod.urlUS : prod.urlES;
+                        return (
+                          <div
+                            key={prod.id}
+                            className="rounded-2xl border border-orange-200 bg-white p-3 shadow-sm"
+                          >
+                            <span className="inline-block rounded-full bg-orange-100 px-2 py-0.5 text-[10px] font-extrabold text-[#c2410c]">
+                              {prod.badge}
+                            </span>
                             <p className="mt-1 font-display text-xs font-extrabold text-zinc-900 leading-snug">
                               {prod.title}
                             </p>
