@@ -40,6 +40,15 @@ export interface ChatAmazonProductCard {
   subtitle: string;
   urlUS: string;
   urlES: string;
+  ctaLabel?: string;
+  image?: string | null;
+  priceDisplay?: string | null;
+  listPriceDisplay?: string | null;
+  savingsPercentage?: number | null;
+  inStock?: boolean | null;
+  isOutOfStock?: boolean | null;
+  live?: boolean;
+  fetchedAt?: string | null;
 }
 
 interface ChatMessage {
@@ -62,7 +71,111 @@ const INITIAL_QUICK_OPTIONS = [
 ];
 
 const DEFAULT_WELCOME =
-  "¡Hola! 🔥🥩 Soy tu Asesor de Parrillas Eléctricas de Interior IA de ParrillaEnCasa.com (modelo mini rápido). Cuéntame tu presupuesto, el espacio de tu cocina o cuántas porciones cocinas a la vez, y te ayudaré a elegir entre George Foreman, Cuisinart, Hamilton Beach o Ninja (y qué placas de repuesto, pinzas o termómetro comprar en Amazon Estados Unidos).";
+  "¡Hola! 🔥🥩 Soy tu Asesor de Parrillas Eléctricas de Interior IA de ParrillaEnCasa.com (modelo mini rápido). Cuéntame tu presupuesto, el espacio de tu cocina o cuántas porciones cocinas a la vez, y te ayudaré a elegir entre George Foreman, Cuisinart, Hamilton Beach o Ninja (y qué placas de repuesto, pinzas o termómetro comprar en Amazon).";
+
+function ChatProductCardItem({
+  prod,
+  region,
+  storeName,
+  sessionId,
+}: {
+  prod: ChatAmazonProductCard;
+  region: AmazonStoreRegion;
+  storeName: string;
+  sessionId: string | null;
+}) {
+  const [imgFailed, setImgFailed] = useState(false);
+  const prodUrl = region === "US" ? prod.urlUS : prod.urlES;
+  const showLivePrice =
+    region === "ES" && Boolean(prod.live) && Boolean(prod.priceDisplay);
+  const showSavings =
+    showLivePrice &&
+    typeof prod.savingsPercentage === "number" &&
+    prod.savingsPercentage > 0;
+  const showListPrice =
+    showLivePrice &&
+    Boolean(prod.listPriceDisplay) &&
+    prod.listPriceDisplay !== prod.priceDisplay;
+
+  return (
+    <div className="rounded-2xl border border-orange-200 bg-white p-3 shadow-sm">
+      <div className="flex items-start gap-3">
+        {prod.image && !imgFailed && (
+          <div className="h-16 w-16 shrink-0 rounded-xl bg-white border border-stone-200 p-1.5 flex items-center justify-center overflow-hidden">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={prod.image}
+              alt={prod.title}
+              loading="lazy"
+              onError={() => setImgFailed(true)}
+              className="h-full w-full object-contain"
+            />
+          </div>
+        )}
+        <div className="min-w-0 flex-1">
+          <span className="inline-block rounded-full bg-orange-100 px-2 py-0.5 text-[10px] font-extrabold text-[#c2410c]">
+            {prod.badge}
+          </span>
+          <p className="mt-1 font-display text-xs font-extrabold text-zinc-900 leading-snug">
+            {prod.title}
+          </p>
+
+          {region === "ES" && prod.live && prod.isOutOfStock ? (
+            <span className="mt-1 inline-flex items-center rounded-md bg-amber-50 border border-amber-300 px-2 py-0.5 text-[10px] font-bold text-amber-900">
+              ⚠️ Temporalmente sin stock
+            </span>
+          ) : showLivePrice ? (
+            <div className="mt-1 flex flex-wrap items-center gap-1.5">
+              <span className="font-display text-sm font-extrabold text-zinc-950">
+                {prod.priceDisplay}
+              </span>
+              {showListPrice && (
+                <span className="text-[11px] text-zinc-400 line-through">
+                  {prod.listPriceDisplay}
+                </span>
+              )}
+              {showSavings && (
+                <span className="rounded-full bg-emerald-100 border border-emerald-200 px-1.5 py-0.5 text-[10px] font-extrabold text-emerald-800">
+                  -{prod.savingsPercentage}%
+                </span>
+              )}
+              {prod.inStock && (
+                <span className="text-[10px] font-bold text-emerald-700">
+                  ✓ En stock
+                </span>
+              )}
+            </div>
+          ) : null}
+
+          <p className="mt-0.5 text-[11px] text-zinc-600 line-clamp-2">
+            {prod.subtitle}
+          </p>
+        </div>
+      </div>
+
+      <a
+        href={prodUrl}
+        target="_blank"
+        rel="nofollow sponsored noopener noreferrer"
+        onClick={() =>
+          trackClick("chat-product-card", {
+            session_id: sessionId,
+            article_slug: prod.id,
+            article_title: prod.title,
+            category: "amazon",
+            target_url: prodUrl,
+          })
+        }
+        className="mt-2.5 flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#ea580c] px-3 py-2 text-xs font-extrabold text-white hover:bg-[#c2410c] transition"
+      >
+        <span>
+          🔥 {prod.ctaLabel || `Ver precio hoy en ${storeName}`}
+        </span>
+        <span>↗</span>
+      </a>
+    </div>
+  );
+}
 
 export default function ParrillaEnCasaChatWidget() {
   const [isOpen, setIsOpen] = useState(false);
@@ -77,6 +190,15 @@ export default function ParrillaEnCasaChatWidget() {
 
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const pendingPromptRef = useRef<string | null>(null);
+
+  const changeRegion = (next: AmazonStoreRegion) => {
+    setRegion(next);
+    try {
+      localStorage.setItem("pec_amazon_region", next);
+    } catch {
+      // ignore
+    }
+  };
 
   useEffect(() => {
     setRegion(detectUserAmazonRegion());
@@ -389,10 +511,10 @@ export default function ParrillaEnCasaChatWidget() {
             </div>
 
             <div className="flex items-center gap-1">
-              <div className="hidden sm:flex items-center rounded-full bg-white/10 p-0.5 text-[10px] font-bold mr-1">
+              <div className="flex items-center rounded-full bg-white/10 p-0.5 text-[10px] font-bold mr-1">
                 <button
                   type="button"
-                  onClick={() => setRegion("US")}
+                  onClick={() => changeRegion("US")}
                   className={`px-1.5 py-0.5 rounded-full cursor-pointer ${
                     region === "US"
                       ? "bg-orange-400 text-zinc-950"
@@ -403,7 +525,7 @@ export default function ParrillaEnCasaChatWidget() {
                 </button>
                 <button
                   type="button"
-                  onClick={() => setRegion("ES")}
+                  onClick={() => changeRegion("ES")}
                   className={`px-1.5 py-0.5 rounded-full cursor-pointer ${
                     region === "ES"
                       ? "bg-orange-400 text-zinc-950"
@@ -480,43 +602,15 @@ export default function ParrillaEnCasaChatWidget() {
                   m.recommendedProducts &&
                   m.recommendedProducts.length > 0 && (
                     <div className="space-y-2 pl-1">
-                      {m.recommendedProducts.map((prod) => {
-                        const prodUrl = region === "US" ? prod.urlUS : prod.urlES;
-                        return (
-                          <div
-                            key={prod.id}
-                            className="rounded-2xl border border-orange-200 bg-white p-3 shadow-sm"
-                          >
-                            <span className="inline-block rounded-full bg-orange-100 px-2 py-0.5 text-[10px] font-extrabold text-[#c2410c]">
-                              {prod.badge}
-                            </span>
-                            <p className="mt-1 font-display text-xs font-extrabold text-zinc-900 leading-snug">
-                              {prod.title}
-                            </p>
-                            <p className="mt-0.5 text-[11px] text-zinc-600 line-clamp-2">
-                              {prod.subtitle}
-                            </p>
-                            <a
-                              href={prodUrl}
-                              target="_blank"
-                              rel="nofollow sponsored noopener noreferrer"
-                              onClick={() =>
-                                trackClick("chat-product-card", {
-                                  session_id: sessionId,
-                                  article_slug: prod.id,
-                                  article_title: prod.title,
-                                  category: "amazon",
-                                  target_url: prodUrl,
-                                })
-                              }
-                              className="mt-2 flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#ea580c] px-3 py-2 text-xs font-extrabold text-white hover:bg-[#c2410c] transition"
-                            >
-                              <span>🔥 Ver precio hoy en {storeName}</span>
-                              <span>↗</span>
-                            </a>
-                          </div>
-                        );
-                      })}
+                      {m.recommendedProducts.map((prod) => (
+                        <ChatProductCardItem
+                          key={prod.id}
+                          prod={prod}
+                          region={region}
+                          storeName={storeName}
+                          sessionId={sessionId}
+                        />
+                      ))}
                     </div>
                   )}
 
@@ -634,7 +728,7 @@ export default function ParrillaEnCasaChatWidget() {
           </span>
           <span className="mt-0.5 block text-zinc-600">
             Dime el tamaño de tu cocina y porciones y te recomiendo el modelo
-            exacto en Amazon EE. UU.
+            exacto en Amazon.
           </span>
         </button>
       )}
