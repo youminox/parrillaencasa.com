@@ -186,7 +186,7 @@ export default function ParrillaEnCasaChatWidget() {
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [input, setInput] = useState("");
   const [isLoading, setIsLoading] = useState(false);
-  const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
 
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const pendingPromptRef = useRef<string | null>(null);
@@ -194,7 +194,7 @@ export default function ParrillaEnCasaChatWidget() {
   const changeRegion = (next: AmazonStoreRegion) => {
     setRegion(next);
     try {
-      localStorage.setItem("pec_amazon_region", next);
+      localStorage.setItem("pec_amazon_region_v2", next);
     } catch {
       // ignore
     }

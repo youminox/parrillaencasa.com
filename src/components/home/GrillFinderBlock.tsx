@@ -60,7 +60,7 @@ export default function GrillFinderBlock({
   const [portions, setPortions] =
     useState<GrillFinderOption["portionsFilter"]>("3–5");
   const [sqInches, setSqInches] = useState(118);
-  const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
 
   useEffect(() => {
     setRegion(detectUserAmazonRegion());
